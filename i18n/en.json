@@ -1,0 +1,10 @@
+[
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):",
+  "--run \"wc product list --user=administrator\"`.",
+  ".ddev.site, or with `--runtime docker` or `--runtime kubernetes`",
+  "` sets up webship-js with the WooCommerce step pack and the WordPress pack it extends; `--run` runs the suite.",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-woocommerce-project.sh",
+  "in a container like every other project: on DDEV by default, at https://",
+  "the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh"
+]
