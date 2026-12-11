@@ -1,0 +1,11 @@
+{
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-data` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "--run \"wc product list --user=administrator\"`.": "--run \"wc product list --user=administrator\"`.",
+  ".ddev.site, or with `--runtime docker` or `--runtime kubernetes`": ".ddev.site، أو بـ `--runtime docker` أو `--runtime kubernetes`",
+  "` sets up webship-js with the WooCommerce step pack and the WordPress pack it extends; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات WooCommerce وحزمة WordPress التي توسّعها؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "`bash cmd-woocommerce-project.sh": "`bash cmd-woocommerce-project.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh": "أداة إضافة WordPress: `bash cmd-tools-wordpress-cli.sh",
+  "WooCommerce": "WooCommerce"
+}
