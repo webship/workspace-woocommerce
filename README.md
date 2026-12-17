@@ -1,5 +1,9 @@
 # @webship.co/workspace-woocommerce
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-woocommerce) · [GitHub](https://github.com/webship/workspace-woocommerce) · [Issues](https://github.com/webship/workspace-woocommerce/issues) · [Releases](https://github.com/webship/workspace-woocommerce/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/woocommerce) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 WooCommerce for the [Webship Workspace](https://github.com/webship/workspace) dashboard, on top of its
 WordPress plugin ([`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress)):
 a builder that makes a real shop in a container — WordPress with the free WooCommerce plugin, set up
@@ -17,7 +21,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 the shop's site is made by that plugin's builder, and the shop's command line is that plugin's WP-CLI
 tool (`cmd-tools-wordpress-cli.sh`, with WP-CLI's `wc` commands).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate woocommerce --with-needs                
 bash core/scripts/plugins.sh --install woocommerce                                       # the builder, functions, args, AI items
 bash core/scripts/plugins.sh --configure woocommerce                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require woocommerce --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays. The WordPress plugin
@@ -277,3 +283,15 @@ After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-a
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of WooCommerce (the build makes them with its own tools).
+
+| User | Role in WooCommerce | What they can do |
+| --- | --- | --- |
+| `administrator` | administrator | Everything, the shop and the site |
+| `shop_manager` | shop_manager | Products, orders, coupons, reports and shop settings |
+| `customer` | customer | Own account, orders and addresses |
+
+Roles as WooCommerce documents them: https://woocommerce.com/document/roles-capabilities/
